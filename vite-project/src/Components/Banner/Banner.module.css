@@ -1,0 +1,92 @@
+.banner {
+  position: relative;
+  min-height: 86vh;
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.35) 42%,
+    rgba(0, 0, 0, 0.08) 100%
+  );
+}
+
+.contents {
+  position: relative;
+  z-index: 1;
+  padding: 180px 48px 80px;
+  max-width: 680px;
+}
+
+.kicker {
+  letter-spacing: 0.28em;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  color: #e5e5e5;
+}
+
+.title {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  line-height: 1.05;
+  margin-bottom: 16px;
+}
+
+.description {
+  font-size: 1.15rem;
+  line-height: 1.45;
+  max-width: 540px;
+  margin-bottom: 22px;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.play,
+.info {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 22px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.play {
+  background: #fff;
+  color: #000;
+}
+
+.info {
+  background: rgba(109, 109, 110, 0.7);
+  color: #fff;
+}
+
+.play:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.info:hover {
+  background: rgba(109, 109, 110, 0.45);
+}
+
+.fade {
+  position: relative;
+  z-index: 1;
+  height: 8rem;
+  margin-top: -8rem;
+  background: linear-gradient(180deg, transparent, #141414);
+}
